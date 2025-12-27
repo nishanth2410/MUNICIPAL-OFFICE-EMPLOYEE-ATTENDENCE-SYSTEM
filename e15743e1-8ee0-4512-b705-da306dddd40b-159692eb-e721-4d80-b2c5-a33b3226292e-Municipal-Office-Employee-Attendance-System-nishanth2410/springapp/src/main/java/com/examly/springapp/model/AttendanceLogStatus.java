@@ -1,0 +1,8 @@
+package com.examly.springapp.model;
+
+public class AttendanceLogStatus {
+    public AttendanceLogStatus() {
+
+    }
+    
+}
